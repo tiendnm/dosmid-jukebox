@@ -12,3 +12,6 @@ QUEUE.TXT
 *.res
 *.zip
 music/
+windows/DOSMidJukebox/MuseScore-LICENSE.txt
+*.o
+.claude/

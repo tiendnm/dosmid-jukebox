@@ -1,7 +1,7 @@
 # DOSMid Jukebox
 
-A keyboard-driven MIDI jukebox for MS-DOS, built on top of [DOSMid](https://mateusz.fr/dosmid/) by Mateusz Viste.
-DOSMid plays the music; this project adds a song browser and a new playback screen.
+A keyboard-driven MIDI jukebox for MS-DOS and Windows, built on top of [DOSMid](https://mateusz.fr/dosmid/) by Mateusz Viste.
+On MS-DOS, DOSMid plays the music; this project adds a song browser and a new playback screen.
 
 ![Playback screen](docs/player.png)
 ![Song browser](docs/menu.png)
@@ -89,7 +89,7 @@ not with a real one. It is built for Windows 95 and later, but the old ones are 
 | Folder | Contents |
 |---|---|
 | `menu` | Song browser, written for this project |
-| `player` | DOSMid 0.9.8 source. `ui.c` and `icons.h` are new, `dosmid.c` and `ui.h` are modified |
+| `player` | DOSMid 0.9.8 source. `icons.h`, `loud.c` and `loud.h` are new; `ui.c` is rewritten; `dosmid.c`, `ui.h` and the `midi`, `fio` and `mem` files are modified |
 | `bin` | Files to copy to the root of drive C: |
 | `windows` | Windows version. Uses `ui.c`, `icons.h`, `gm.h` and `loud.c` of `player`. `DOSMidJukebox` inside is ready to run |
 | `tools` | Generator for dense test files |
