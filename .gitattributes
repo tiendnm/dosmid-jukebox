@@ -1,0 +1,13 @@
+* text=auto
+*.c text
+*.h text
+*.BAT text eol=crlf
+*.TXT text eol=crlf
+*.EXE binary
+*.lib binary
+*.png binary
+*.sh text eol=lf
+*.exe binary
+*.ico binary
+*.INI text eol=crlf
+*.ini text eol=crlf

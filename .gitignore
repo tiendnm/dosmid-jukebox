@@ -1,0 +1,14 @@
+*.obj
+*.map
+*.err
+*.mid
+*.MID
+*.m3u
+*.M3U
+*.cfg
+*.CFG
+QUEUE.TXT
+*.sf2
+*.res
+*.zip
+music/
