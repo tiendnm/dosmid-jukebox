@@ -12,6 +12,11 @@ There is also a [version for Windows](windows/DOSMidJukebox/README.txt) with the
 
 > This is an unofficial derivative. Please do not report its bugs to the DOSMid author.
 
+## Download
+
+Get the latest version from the [releases page](https://github.com/tiendnm/dosmid-jukebox/releases/latest):
+one file for MS-DOS and one for Windows. The Windows one comes with the GeneralUser GS SoundFont and needs no installation.
+
 ## What it adds
 
 - Song browser with real titles, categories, favourites, search and shuffle
@@ -24,11 +29,11 @@ Everything runs in 80x25 text mode with redefined VGA characters.
 
 ## Status
 
-Early. Written for one machine: Am5x86-133, Sound Blaster AWE64, Cirrus Logic VLB, MS-DOS 6.22.
+Written for and tested on one machine: Am5x86-133, Sound Blaster AWE64, Cirrus Logic VLB, MS-DOS 6.22.
 In DOSBox (sound disabled, 20000 cycles) notes stay within 1 ms of schedule, up to 3000 notes per second.
 Real synthesizers run out of voices long before that.
 
-Music files and SoundFonts are not included. The Windows version plays through a Windows MIDI device, or through any `.sf2` file:
+Music files are not included, and SoundFonts are not in this repository. The Windows version plays through a Windows MIDI device, or through any `.sf2` file:
 [GeneralUser GS](https://github.com/mrbumpy409/GeneralUser-GS) is a good start. Put it next to `DOSMidJukebox.exe`.
 
 ## Installing

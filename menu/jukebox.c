@@ -448,7 +448,7 @@ int main(int argc, char **argv) {
   if (argc > 1) return prepare(argv[1]);
   if (cc < 0 || cc >= ncat || cat[cc].dir == -2) cc = sc = 0;
   build_view();
-  if (!nview && cc == 0) { cc = 1; build_view(); }
+  if (!nview && cc == 0 && ncat > 2) { cc = cat[1].dir == -2 ? 2 : 1; build_view(); }   /* -2: the empty line */
   screen_init();
   for (;;) {
     draw_all(); msg[0] = 0;
